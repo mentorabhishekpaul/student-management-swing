@@ -1,0 +1,12 @@
+-- Create database and table for Student Management System
+CREATE DATABASE IF NOT EXISTS sms_db;
+USE sms_db;
+
+CREATE TABLE IF NOT EXISTS students (
+  id INT PRIMARY KEY AUTO_INCREMENT,
+  name VARCHAR(100) NOT NULL,
+  email VARCHAR(100) NOT NULL UNIQUE,
+  course VARCHAR(100) NOT NULL,
+  dob DATE NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
